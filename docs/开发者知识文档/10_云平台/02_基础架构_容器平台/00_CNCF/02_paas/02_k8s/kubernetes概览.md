@@ -6,6 +6,8 @@
 - [深入浅出 Kubernetes 项目网关与应用路由](https://mp.weixin.qq.com/s/G-IwqLlujRnyQReDNi6uOA)
 - [k8s gitbook](https://feisky.gitbooks.io/kubernetes/content/)
 
+- [NRP的教程](https://nrp.ai/documentation/userdocs/tutorial/docker/)
+
 
 ## k8s yaml
 

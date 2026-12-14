@@ -15,7 +15,7 @@ https://github.com/containers/podman
 
 
 podman 项目对标的是docker命令的代替，官方说明是A tool for managing OCI containers and pods
- buildah项目实现的是dockerfile的脚本化执行，官方说明是A tool that facilitates building OCI images
+buildah 项目实现的是dockerfile的脚本化执行，官方说明是A tool that facilitates building OCI images
 skopeo 项目负责处理镜像相关的工作，比如检查、复制、签名，官方说明是Work with remote images registries - retrieving information, images, signing content
 
 

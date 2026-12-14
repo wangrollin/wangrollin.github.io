@@ -1,5 +1,13 @@
 
 
+## datagrip 中配置东八区展示
+
+1. 右键目标 PostgreSQL 数据源 -> Properties（属性）。
+2. 切换到 Advanced（高级） 标签页。
+3. 找到 VM options 输入框，填入 -Duser.timezone=Asia/Shanghai（如果里面原本有其他参数，用空格隔开即可）。
+4. 点击 Apply，然后先断开现有连接（点击工具栏的红色停止按钮 Disconnect），再点击 Test Connection 测试。
+
+
 ## tips
 
 CURRENT_TIMESTAMP 2024-11-25 10:44:27
